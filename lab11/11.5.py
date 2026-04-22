@@ -1,10 +1,7 @@
 import math
 from tkinter import *
-class Cell:
-    def __int__(self):
-        pass
 
-class Game:
+class Cells(Label):
     def __init__(self):
         window = Tk()
         window.title("Tic-Tac-Toe")
@@ -81,4 +78,4 @@ class Game:
         elif self.list[2][0] + self.list[1][1] + self.list[0][2] == 30 :
             self.status_label.config(text='Выйграли X')
 
-Game()
+Cells()

@@ -82,6 +82,7 @@ class CarRace(tk.Tk):
         self.raceContainer.delete("all")
         self.createCarAt(x0=self.dx, y0=self.canvasHeight - 10)
         self.after(10, self.startMoveAnimation)
-
-
 CarRace()
+class CarRacing(CarRace):
+    def __init__(self)-> None:
+        super().__init__()

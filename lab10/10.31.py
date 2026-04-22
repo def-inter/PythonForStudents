@@ -19,3 +19,4 @@ for el in list_s:
             print(f"{el} occurs {lists.count(el)} times")
         else:
             print(f"{el} occurs {lists.count(el)} time")
+a = list(5)

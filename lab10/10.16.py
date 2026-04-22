@@ -19,7 +19,7 @@ count = 0
 while count != len(numbers) - 1:
     count = 0
     for i in range(len(numbers) - 1):
-        if numbers[i] < numbers[i + 1]:
+        if numbers[i] > numbers[i + 1]:
             numbers[i],numbers[i + 1] = numbers[i + 1],numbers[i];
         else:
             count +=1
