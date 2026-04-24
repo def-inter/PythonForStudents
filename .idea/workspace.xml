@@ -5,38 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ab9e3d37-1203-4018-bfc0-07d1bc89dff6" name="Changes" comment="23.03.2026/3">
-      <change afterPath="$PROJECT_DIR$/lab12/12.1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.11.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.12.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.15.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.8.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/12.9.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab12/test.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab13/13.2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab13/13.3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab13/13.4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab13/13.5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab13/test.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Bar_chart.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Customization_of_Plots.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Histogram.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Pie_chart.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Plotting_curves_of_given_equation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab14/#Plotting_two_or_more_lines_on_same_plot.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.1.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.16.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.16.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.2.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.23.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.23.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.3.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab10/10.31.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab10/10.31.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab11/11.10.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab11/11.10.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab11/11.12.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab11/11.12.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab11/11.5.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab11/11.5.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab9/9.17.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab9/9.17.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/12.11.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/12.11.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/12.12.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/12.12.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/12.15.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/12.15.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/12.8.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/12.8.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/12.9.py" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/12.9.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab12/test.txt" beforeDir="false" afterPath="$PROJECT_DIR$/lab12/test.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,70 +57,75 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.#Bar_chart.executor&quot;: &quot;Run&quot;,
-    &quot;Python.#Customization_of_Plots.executor&quot;: &quot;Run&quot;,
-    &quot;Python.#Histogram.executor&quot;: &quot;Run&quot;,
-    &quot;Python.#Pie_chart.executor&quot;: &quot;Run&quot;,
-    &quot;Python.#Plotting_curves_of_given_equation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.#Plotting_two_or_more_lines_on_same_plot.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.11.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.12.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.13.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.16.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.17.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.23.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.31.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.7.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.8.executor&quot;: &quot;Run&quot;,
-    &quot;Python.10.9.executor&quot;: &quot;Run&quot;,
-    &quot;Python.11.1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.11.10.executor&quot;: &quot;Run&quot;,
-    &quot;Python.11.12.executor&quot;: &quot;Run&quot;,
-    &quot;Python.11.5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.12.1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.12.2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.12.4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.12.5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.13.2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.13.3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.13.4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.13.5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.12.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.13-1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.13-2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.14.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.15.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.16.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.17.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.19.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.23.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.25.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.9.6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex12.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex19.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex23.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ex25.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;F:/PythonForStudents/lab11&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.#Bar_chart.executor": "Run",
+    "Python.#Customization_of_Plots.executor": "Run",
+    "Python.#Histogram.executor": "Run",
+    "Python.#Pie_chart.executor": "Run",
+    "Python.#Plotting_curves_of_given_equation.executor": "Run",
+    "Python.#Plotting_two_or_more_lines_on_same_plot.executor": "Run",
+    "Python.10.1.executor": "Run",
+    "Python.10.11.executor": "Run",
+    "Python.10.12.executor": "Run",
+    "Python.10.13.executor": "Run",
+    "Python.10.16.executor": "Run",
+    "Python.10.17.executor": "Run",
+    "Python.10.2.executor": "Run",
+    "Python.10.23.executor": "Run",
+    "Python.10.3.executor": "Run",
+    "Python.10.31.executor": "Run",
+    "Python.10.5.executor": "Run",
+    "Python.10.7.executor": "Run",
+    "Python.10.8.executor": "Run",
+    "Python.10.9.executor": "Run",
+    "Python.11.1.executor": "Run",
+    "Python.11.10.executor": "Run",
+    "Python.11.12.executor": "Run",
+    "Python.11.5.executor": "Run",
+    "Python.12.1.executor": "Run",
+    "Python.12.11.executor": "Run",
+    "Python.12.12.executor": "Run",
+    "Python.12.15.executor": "Run",
+    "Python.12.2.executor": "Run",
+    "Python.12.4.executor": "Run",
+    "Python.12.5.executor": "Run",
+    "Python.12.8.executor": "Run",
+    "Python.12.9.executor": "Run",
+    "Python.13.2.executor": "Run",
+    "Python.13.3.executor": "Run",
+    "Python.13.4.executor": "Run",
+    "Python.13.5.executor": "Run",
+    "Python.9.1.executor": "Run",
+    "Python.9.12.executor": "Run",
+    "Python.9.13-1.executor": "Run",
+    "Python.9.13-2.executor": "Run",
+    "Python.9.14.executor": "Run",
+    "Python.9.15.executor": "Run",
+    "Python.9.16.executor": "Run",
+    "Python.9.17.executor": "Run",
+    "Python.9.19.executor": "Run",
+    "Python.9.2.executor": "Run",
+    "Python.9.23.executor": "Run",
+    "Python.9.25.executor": "Run",
+    "Python.9.3.executor": "Run",
+    "Python.9.5.executor": "Run",
+    "Python.9.6.executor": "Run",
+    "Python.ex1.executor": "Run",
+    "Python.ex12.executor": "Run",
+    "Python.ex19.executor": "Run",
+    "Python.ex2.executor": "Run",
+    "Python.ex23.executor": "Run",
+    "Python.ex25.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "F:/PythonForStudents/lab11",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="F:\PythonForStudents\lab11" />
@@ -190,7 +170,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774290807054</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="23.03.2026/3">
+      <option name="closed" value="true" />
+      <created>1776863499534</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1776863499534</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
