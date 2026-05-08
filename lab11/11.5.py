@@ -1,3 +1,39 @@
+"""
+    source 11.5.py
+
+    **11.5 (Game: Tic-tac-toe) Write a program that plays the tic-tac-toe game. Two players
+take turns clicking an available cell in a grid with their respective tokens (either X or O).
+When one player has placed three tokens in a horizontal, vertical, or diagonal row on the
+grid, the game is over and that player has won. A draw (no winner) occurs when all the
+cells in the grid have been filled with tokens and neither player has achieved a win. Figure
+12.17 shows the representative sample runs of the example.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+"""
+    Label
+            ▲
+            |
+            |
+    Cells
+    
+    - oImage: PhotoImage
+    - xImage: PhotoImage
+    - emptyImage: PhotoImage
+    - frame: Frame
+    - canvases: list
+    - current_player: str
+    - list: list
+    - count: int
+    - status_label: Label
+    
+    + __init__()
+    + on_click(row, col)
+"""
+
 import math
 from tkinter import *
 

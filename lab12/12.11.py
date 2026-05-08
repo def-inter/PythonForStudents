@@ -1,3 +1,16 @@
+"""
+    source 12.11.py
+
+    12.11 ( Класс TriangleError) Измените класс Triangle в упражнении по
+программированию 11.1, чтобы он выбрасывал исключение RuntimeError.
+исключение, если три данные стороны не могут образовать треугольник.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
 import math
 
 

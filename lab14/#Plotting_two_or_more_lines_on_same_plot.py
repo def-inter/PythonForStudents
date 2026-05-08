@@ -1,33 +1,34 @@
+"""
+    source #Plotting_two_or_more_lines_on_same_plot.py
+
+    Task: compare two datasets on the same graph.
+    You need to:
+        use the same x-axis for both datasets
+        plot two different y-series
+        compare their behavior visually
+    Meaning: comparing two processes or objects.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
 import matplotlib.pyplot as plt
 
-# line 1 points
-x1 = [1,2,3]
-y1 = [2,4,1]
+x = [1,2,3]
 
-# plotting the line 1 points
-plt.plot(x1, y1, label = "line 1")
+student_a = [2,4,1]
+student_b = [4,1,3]
 
-# line 2 points
-x2 = [1,2,3]
-y2 = [4,1,3]
+plt.plot(x, student_a, label='Student A', marker='o')
+plt.plot(x, student_b, label='Student B', marker='s')
 
-# plotting the line 2 points
-plt.plot(x2, y2, label = "line 2")
+plt.xlabel('Test number')
+plt.ylabel('Score')
+plt.title('Student performance comparison')
 
-# naming the x axis
-plt.xlabel('x - axis')
-
-# naming the y axis
-plt.ylabel('y - axis')
-
-# giving a title to my graph
-plt.title("Two lines on same graph!")
-
-# show a legend on the plot
 plt.legend()
+plt.grid(True)
 
-# function to show the plot
-def show():
-    plt.show()
-
-show()
+plt.show()

@@ -1,27 +1,33 @@
-# bar chart
+"""
+    source #Bar_chart.py
+
+
+    Task: compare values across different categories.
+    You need to:
+        define a set of categories (e.g., one, two, three)
+        assign a numerical value to each category
+        visually compare their sizes
+    Meaning: comparison of quantities between groups.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
 import matplotlib.pyplot as plt
 
-# x-coordinates of left sides of bars
-left = [1, 2, 3, 4, 5]
+students = ['Anna', 'Boris', 'Carla', 'David', 'Eva']
+scores = [80, 30, 40, 60, 50]
 
-# heights of bars
-height = [10, 24, 36, 40, 5]
+colors = ['red', 'green', 'blue', 'orange', 'purple']
 
-# labels for bars
-tick_label = ['one', 'two', 'three', 'four', 'five']
+plt.bar(students, scores, color=colors, width=0.6)
 
-# plotting a bar chart
-plt.bar(left, height, tick_label = tick_label,
-    width = 0.8, color = ['red', 'green'])
+plt.xlabel('Students')
+plt.ylabel('Scores')
+plt.title('Exam results')
 
-# naming the x-axis
-plt.xlabel('x - axis')
+plt.grid(True, linestyle='--', alpha=0.5)
 
-# naming the y-axis
-plt.ylabel('y - axis')
-
-# plot title
-plt.title('My bar chart!')
-
-# function to show the plot
 plt.show()

@@ -1,3 +1,18 @@
+"""
+    source 12.12.py
+
+    12.12 ( Ошибка треугольника class) Определите класс исключений с именем
+TriangleError. который расширяет RuntimeError. Класс TriangleError содержит поля
+private date side1, side2 и side3 с методами доступа для трех стороны треугольника.
+Измените класс Triangle в упражнении 12.1, чтобы он выбрасывал TriangleError
+исключение, если три данные стороны не могут образовать треугольник.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
 import math
 
 

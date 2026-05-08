@@ -1,3 +1,17 @@
+"""
+    source 13.5.py
+
+    *13.5 ( Tkinter : подсчитайте количество вхождений каждой буквы ) Повторите
+предыдущее упражнение, чтобы отобразить гистограмму результата, как показано
+на рисунке 14.4. Вам необходимо отобразить сообщение в окне сообщений, если
+файл не существует.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
 import tkinter as tk
 import tkinter.filedialog
 from tkinter import *

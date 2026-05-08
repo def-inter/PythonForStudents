@@ -1,15 +1,54 @@
 """
-    source 10.9.py
+    source 11.12.py
 
-    **11.10 (Tkinter: four cars) Write a program that simulates four cars racing, as shown in
-    Figure 12.22. You should define a subclass of Canvas to display a car.
+    **11.12 (Tkinter: a group of clocks) Write a program that displays four clocks, as shown in
+    Figure 12.24.
 
     author Protasenya Yulian
     email nasamalashfreak@gmail.com
     version 2025.2.2(EAP) 18.09.2025
     group 10701325
 """
-
+"""
+    SimpleClock (tk.Canvas)
+    
+    - __radius: float
+    - __x0: float
+    - __y0: float
+    - __dHour: float
+    - __dMinute: float
+    - __dSecond: float
+    - __hArrow: int
+    - __mArrow: int
+    - __sArrow: int
+    - __hours: int
+    - __minutes: int
+    - __seconds: int
+    
+    + __init__(root, radius, initialTime)
+    + setTime(formatedString)
+    - _findArrowEnd(angle, length)
+    - _updateArrow(arrow, angle, length)
+    - _updateArrows()
+    
+    
+            ▲
+            |
+            |
+    SimpleClockApp (tk.Tk)
+    
+    - title: str (window title)
+    - geometry: str
+    - clocksFrame: Frame
+    
+    + __init__()
+    
+    
+            ▲
+            |
+            |
+    tk.Tk / tk.Canvas (library base classes)
+"""
 import tkinter as tk
 import math
 
@@ -119,7 +158,7 @@ class SimpleClockApp(tk.Tk):
     def __init__(self):
         super().__init__()
 
-        self.title("Racing Cars")
+        self.title("Clocks")
         self.geometry("600x150+760+250")
         self.resizable(False, False)
 

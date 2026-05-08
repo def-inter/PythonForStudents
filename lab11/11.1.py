@@ -1,3 +1,50 @@
+"""
+    source 11.1.py
+
+    **11.1 (The Triangle class) Design a class named Triangle that extends the GeometricObject
+    class. The Triangle class contains:
+         Three float data fields named side1, side2, and side3 to denote the three sides of
+        the triangle.
+         A constructor that creates a triangle with the specified side1, side2, and side3
+        with default values 1.0.
+         The accessor methods for all three data fields.
+         A method named getArea() that returns the area of this triangle.
+         A method named getPerimeter() that returns the perimeter of this triangle.
+         A method named __str__() that returns a string description for the triangle.
+
+    author Protasenya Yulian
+    email nasamalashfreak@gmail.com
+    version 2025.2.2(EAP) 18.09.2025
+    group 10701325
+"""
+
+
+"""
+    - _filled: bool
+    - _color: str
+    
+    + __init__()
+    
+    
+            ▲
+            |
+            |
+    Triangle
+    
+    - __side1: float
+    - __side2: float
+    - __side3: float
+    
+    + __init__()
+    + get_side1()
+    + get_side2()
+    + get_side3()
+    + getArea()
+    + getPerimeter()
+    + __str__()
+"""
+
+
 import math
 from tkinter import *
 class GeometricObject:
